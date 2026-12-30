@@ -1,0 +1,2462 @@
+{
+  "zs_base_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 11.979166666666668,
+      "boot_mean": 11.882018129018538,
+      "boot_std": 1.6962666595952376,
+      "ci_lo": 8.770023606942086,
+      "ci_hi": 15.441247351480744
+    },
+    "cer": {
+      "point": 7.257462686567165,
+      "boot_mean": 7.161986568317756,
+      "boot_std": 1.3532657740353524,
+      "ci_lo": 4.759011668402445,
+      "ci_hi": 10.147603618789335
+    },
+    "semscore": {
+      "point": 0.8892071712762117,
+      "boot_mean": 0.8892036507429126,
+      "boot_std": 0.019010303114862365,
+      "ci_lo": 0.8478337185349888,
+      "ci_hi": 0.9235215577834214
+    },
+    "raw_wer": {
+      "point": 21.29547471162378,
+      "boot_mean": 21.188871959886594,
+      "boot_std": 1.7376253100290537,
+      "ci_lo": 18.033540867984563,
+      "ci_hi": 24.718138018759248
+    },
+    "raw_cer": {
+      "point": 9.470186450064611,
+      "boot_mean": 9.366395767115566,
+      "boot_std": 1.3009575894163625,
+      "ci_lo": 7.1066458617949335,
+      "ci_hi": 12.261706557231973
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "Zero-shot",
+    "subset": "EN",
+    "cells": [
+      "zs_base_en"
+    ]
+  },
+  "zs_base_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 57.64362220058422,
+      "boot_mean": 57.597027277462956,
+      "boot_std": 3.524186472266428,
+      "ci_lo": 51.40432472247066,
+      "ci_hi": 64.6157894736842
+    },
+    "cer": {
+      "point": 33.05756635642882,
+      "boot_mean": 33.03231554732223,
+      "boot_std": 1.7586357673007662,
+      "ci_lo": 29.719084819568874,
+      "ci_hi": 36.95602845761175
+    },
+    "semscore": {
+      "point": 0.710856421213401,
+      "boot_mean": 0.7117715231744867,
+      "boot_std": 0.028018332786020485,
+      "ci_lo": 0.6549960875001393,
+      "ci_hi": 0.7639334648259376
+    },
+    "raw_wer": {
+      "point": 70.42115572967678,
+      "boot_mean": 70.36558114745345,
+      "boot_std": 2.817222294028571,
+      "ci_lo": 65.23748843404367,
+      "ci_hi": 76.381189166314
+    },
+    "raw_cer": {
+      "point": 37.98662322071686,
+      "boot_mean": 37.96450726963386,
+      "boot_std": 1.904093488522638,
+      "ci_lo": 34.45160324079728,
+      "ci_hi": 42.18140391398867
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "Zero-shot",
+    "subset": "DE",
+    "cells": [
+      "zs_base_de"
+    ]
+  },
+  "zs_base_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 33.50160624139514,
+      "boot_mean": 33.19255719083377,
+      "boot_std": 3.542434649644134,
+      "ci_lo": 26.400374645085368,
+      "ci_hi": 39.82743362831858
+    },
+    "cer": {
+      "point": 20.668339007346354,
+      "boot_mean": 20.490326478694982,
+      "boot_std": 2.024847353060598,
+      "ci_lo": 16.448773669845433,
+      "ci_hi": 24.214316515051586
+    },
+    "semscore": {
+      "point": 0.8414795057664455,
+      "boot_mean": 0.8414357298643026,
+      "boot_std": 0.017324585427116252,
+      "ci_lo": 0.8069657461639022,
+      "ci_hi": 0.8745965551296381
+    },
+    "raw_wer": {
+      "point": 44.646182495344505,
+      "boot_mean": 44.29089126092697,
+      "boot_std": 3.5588271686507533,
+      "ci_lo": 37.305046509826234,
+      "ci_hi": 50.94599772520106
+    },
+    "raw_cer": {
+      "point": 24.253200568990042,
+      "boot_mean": 24.061189612912855,
+      "boot_std": 2.1850468364344495,
+      "ci_lo": 19.63575751070995,
+      "ci_hi": 28.036588677326147
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "Zero-shot",
+    "subset": "Combined",
+    "cells": [
+      "zs_base_en",
+      "zs_base_de"
+    ]
+  },
+  "zs_small_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 8.246527777777777,
+      "boot_mean": 8.185895901573582,
+      "boot_std": 1.3626837090199284,
+      "ci_lo": 5.751704117525661,
+      "ci_hi": 11.056737624360574
+    },
+    "cer": {
+      "point": 5.242537313432836,
+      "boot_mean": 5.155562748306429,
+      "boot_std": 1.258269711667133,
+      "ci_lo": 3.032082876962395,
+      "ci_hi": 7.986879385310875
+    },
+    "semscore": {
+      "point": 0.9198316659491795,
+      "boot_mean": 0.9197482690341197,
+      "boot_std": 0.01649541512216764,
+      "ci_lo": 0.8858420552972418,
+      "ci_hi": 0.949155524559319
+    },
+    "raw_wer": {
+      "point": 17.56876663708962,
+      "boot_mean": 17.483500834999507,
+      "boot_std": 1.4760275559312788,
+      "ci_lo": 14.605611452862492,
+      "ci_hi": 20.412148074761934
+    },
+    "raw_cer": {
+      "point": 7.4764629868931145,
+      "boot_mean": 7.379484831330872,
+      "boot_std": 1.2095604551127983,
+      "ci_lo": 5.3667551086290075,
+      "ci_hi": 10.024319048549449
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "Zero-shot",
+    "subset": "EN",
+    "cells": [
+      "zs_small_en"
+    ]
+  },
+  "zs_small_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 46.73807205452775,
+      "boot_mean": 46.70278833541177,
+      "boot_std": 3.301132801690533,
+      "ci_lo": 39.99933155080214,
+      "ci_hi": 52.6335860838537
+    },
+    "cer": {
+      "point": 28.921061702861085,
+      "boot_mean": 28.87122743373079,
+      "boot_std": 2.4417371309800373,
+      "ci_lo": 23.68839612022476,
+      "ci_hi": 33.057462674890395
+    },
+    "semscore": {
+      "point": 0.771554704167341,
+      "boot_mean": 0.7728080640862647,
+      "boot_std": 0.028787552391477973,
+      "ci_lo": 0.7158504587058958,
+      "ci_hi": 0.823853612691164
+    },
+    "raw_wer": {
+      "point": 62.977473065621936,
+      "boot_mean": 63.069714573686475,
+      "boot_std": 3.750618206187941,
+      "ci_lo": 54.98694023632561,
+      "ci_hi": 69.3924174030983
+    },
+    "raw_cer": {
+      "point": 33.373349339735896,
+      "boot_mean": 33.38120948289889,
+      "boot_std": 2.690505860021872,
+      "ci_lo": 27.547514446632565,
+      "ci_hi": 38.10254077939471
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "Zero-shot",
+    "subset": "DE",
+    "cells": [
+      "zs_small_de"
+    ]
+  },
+  "zs_small_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 26.388251491509866,
+      "boot_mean": 26.077543342251158,
+      "boot_std": 2.999550704513565,
+      "ci_lo": 20.286180124223606,
+      "ci_hi": 31.88979521735154
+    },
+    "cer": {
+      "point": 17.550618168786954,
+      "boot_mean": 17.32690255613582,
+      "boot_std": 2.1108460474222794,
+      "ci_lo": 13.059731527499688,
+      "ci_hi": 21.196039833917183
+    },
+    "semscore": {
+      "point": 0.8801519156131946,
+      "boot_mean": 0.8802430683005025,
+      "boot_std": 0.015601424160913752,
+      "ci_lo": 0.8467086277062624,
+      "ci_hi": 0.9076483031603652
+    },
+    "raw_wer": {
+      "point": 39.15270018621974,
+      "boot_mean": 38.81678538204829,
+      "boot_std": 3.383358563007665,
+      "ci_lo": 32.38929251250281,
+      "ci_hi": 44.98896920047744
+    },
+    "raw_cer": {
+      "point": 20.901493598862018,
+      "boot_mean": 20.67893233970547,
+      "boot_std": 2.2256948123558837,
+      "ci_lo": 16.273879017007605,
+      "ci_hi": 24.77987863768484
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "Zero-shot",
+    "subset": "Combined",
+    "cells": [
+      "zs_small_en",
+      "zs_small_de"
+    ]
+  },
+  "zs_medium_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 7.638888888888889,
+      "boot_mean": 7.565970169641952,
+      "boot_std": 1.4400920057300397,
+      "ci_lo": 5.058412413283978,
+      "ci_hi": 10.542758319544031
+    },
+    "cer": {
+      "point": 4.440298507462686,
+      "boot_mean": 4.3442522230772225,
+      "boot_std": 1.2663483612169193,
+      "ci_lo": 2.1753642571233645,
+      "ci_hi": 7.192946746097726
+    },
+    "semscore": {
+      "point": 0.9328338941559196,
+      "boot_mean": 0.932275887237432,
+      "boot_std": 0.016126899528426768,
+      "ci_lo": 0.8995550203746042,
+      "ci_hi": 0.96212832580428
+    },
+    "raw_wer": {
+      "point": 16.77018633540373,
+      "boot_mean": 16.677618728649584,
+      "boot_std": 1.5129793092671382,
+      "ci_lo": 13.936022105319093,
+      "ci_hi": 19.768966014144144
+    },
+    "raw_cer": {
+      "point": 6.664205279675096,
+      "boot_mean": 6.55820140930484,
+      "boot_std": 1.2225443718868023,
+      "ci_lo": 4.441494865501612,
+      "ci_hi": 9.212346919078751
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "Zero-shot",
+    "subset": "EN",
+    "cells": [
+      "zs_medium_en"
+    ]
+  },
+  "zs_medium_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 55.404089581304774,
+      "boot_mean": 55.30970634837399,
+      "boot_std": 11.889244857329555,
+      "ci_lo": 38.4980114801148,
+      "ci_hi": 81.79850775420915
+    },
+    "cer": {
+      "point": 40.882454326094454,
+      "boot_mean": 40.77246236861362,
+      "boot_std": 12.633050115349059,
+      "ci_lo": 23.772476733768123,
+      "ci_hi": 70.09809643775371
+    },
+    "semscore": {
+      "point": 0.7989875784045771,
+      "boot_mean": 0.7998784469648412,
+      "boot_std": 0.025840939187309876,
+      "ci_lo": 0.7465539658148037,
+      "ci_hi": 0.8495737785375431
+    },
+    "raw_wer": {
+      "point": 71.98824681684623,
+      "boot_mean": 71.9831833677469,
+      "boot_std": 11.671857079323365,
+      "ci_lo": 54.65450284646267,
+      "ci_hi": 97.70623833411965
+    },
+    "raw_cer": {
+      "point": 45.30955239238553,
+      "boot_mean": 45.24480535997633,
+      "boot_std": 12.50770017117823,
+      "ci_lo": 28.14568571960878,
+      "ci_hi": 73.95425596271087
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "Zero-shot",
+    "subset": "DE",
+    "cells": [
+      "zs_medium_de"
+    ]
+  },
+  "zs_medium_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 30.151445617255625,
+      "boot_mean": 29.644317296800292,
+      "boot_std": 7.023306447690171,
+      "ci_lo": 18.893462685238756,
+      "ci_hi": 44.99614938603605
+    },
+    "cer": {
+      "point": 23.382906289195486,
+      "boot_mean": 22.88855608315858,
+      "boot_std": 7.4535005379870976,
+      "ci_lo": 12.248434201471909,
+      "ci_hi": 38.94809831026504
+    },
+    "semscore": {
+      "point": 0.8970158659971096,
+      "boot_mean": 0.8972686611072384,
+      "boot_std": 0.014799627308779319,
+      "ci_lo": 0.8662400611335228,
+      "ci_hi": 0.9253893470732679
+    },
+    "raw_wer": {
+      "point": 43.01675977653631,
+      "boot_mean": 42.492426460995354,
+      "boot_std": 7.212922940971007,
+      "ci_lo": 30.97169385008581,
+      "ci_hi": 58.3256813656631
+    },
+    "raw_cer": {
+      "point": 26.698079658605973,
+      "boot_mean": 26.205671164059446,
+      "boot_std": 7.429069787714347,
+      "ci_lo": 15.342022936287636,
+      "ci_hi": 42.31964885243175
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "Zero-shot",
+    "subset": "Combined",
+    "cells": [
+      "zs_medium_en",
+      "zs_medium_de"
+    ]
+  },
+  "zs_largev3_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 7.03125,
+      "boot_mean": 6.96345572310188,
+      "boot_std": 1.4343202139574034,
+      "ci_lo": 4.396578892280654,
+      "ci_hi": 9.973335393727348
+    },
+    "cer": {
+      "point": 4.216417910447761,
+      "boot_mean": 4.12361435318007,
+      "boot_std": 1.273376462813678,
+      "ci_lo": 1.9005692819658162,
+      "ci_hi": 6.928073219111517
+    },
+    "semscore": {
+      "point": 0.9426388966922576,
+      "boot_mean": 0.9422326193850201,
+      "boot_std": 0.01310353288171146,
+      "ci_lo": 0.9147601452082968,
+      "ci_hi": 0.9651657292332786
+    },
+    "raw_wer": {
+      "point": 16.50399290150843,
+      "boot_mean": 16.42197917443494,
+      "boot_std": 1.5469920047674888,
+      "ci_lo": 13.608677192905402,
+      "ci_hi": 19.552924966679875
+    },
+    "raw_cer": {
+      "point": 6.534982462617685,
+      "boot_mean": 6.4333069421016695,
+      "boot_std": 1.2425717843685238,
+      "ci_lo": 4.254868373602596,
+      "ci_hi": 9.06482518011706
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "Zero-shot",
+    "subset": "EN",
+    "cells": [
+      "zs_largev3_en"
+    ]
+  },
+  "zs_largev3_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 40.21421616358325,
+      "boot_mean": 40.25932187747929,
+      "boot_std": 3.3792798254357352,
+      "ci_lo": 34.71694550548411,
+      "ci_hi": 47.68415568203457
+    },
+    "cer": {
+      "point": 25.284384694932783,
+      "boot_mean": 25.31495471314199,
+      "boot_std": 3.331075622506066,
+      "ci_lo": 19.571238142762372,
+      "ci_hi": 32.29558158104871
+    },
+    "semscore": {
+      "point": 0.7838988688431288,
+      "boot_mean": 0.7845253377031338,
+      "boot_std": 0.025833875778595125,
+      "ci_lo": 0.7332989601516411,
+      "ci_hi": 0.8323193265419256
+    },
+    "raw_wer": {
+      "point": 56.513222331048,
+      "boot_mean": 56.66567958077983,
+      "boot_std": 3.822537426840083,
+      "ci_lo": 49.48406797955767,
+      "ci_hi": 64.62837762227328
+    },
+    "raw_cer": {
+      "point": 29.703309895386727,
+      "boot_mean": 29.775162205257963,
+      "boot_std": 3.3418178393775246,
+      "ci_lo": 24.095315189328744,
+      "ci_hi": 36.94422426702289
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "Zero-shot",
+    "subset": "DE",
+    "cells": [
+      "zs_largev3_de"
+    ]
+  },
+  "zs_largev3_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 22.670949977053695,
+      "boot_mean": 22.415830910449905,
+      "boot_std": 2.6322249102977535,
+      "ci_lo": 17.186727518706576,
+      "ci_hi": 27.684050064184856
+    },
+    "cer": {
+      "point": 15.167532700232933,
+      "boot_mean": 14.994825128374583,
+      "boot_std": 2.1841070210267417,
+      "ci_lo": 11.028828083143763,
+      "ci_hi": 19.544371673121038
+    },
+    "semscore": {
+      "point": 0.9001591709298147,
+      "boot_mean": 0.9002257260726372,
+      "boot_std": 0.013607315495251217,
+      "ci_lo": 0.8702896859339425,
+      "ci_hi": 0.925919789233258
+    },
+    "raw_wer": {
+      "point": 35.52141527001862,
+      "boot_mean": 35.281659098207776,
+      "boot_std": 2.959541403724827,
+      "ci_lo": 29.466956251157438,
+      "ci_hi": 41.104973747276524
+    },
+    "raw_cer": {
+      "point": 18.54551920341394,
+      "boot_mean": 18.377403828107514,
+      "boot_std": 2.2123065519464498,
+      "ci_lo": 14.216296887159702,
+      "ci_hi": 22.981141055307585
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "Zero-shot",
+    "subset": "Combined",
+    "cells": [
+      "zs_largev3_en",
+      "zs_largev3_de"
+    ]
+  },
+  "zs_w2v2_base960h_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 34.11458333333333,
+      "boot_mean": 34.10754862087183,
+      "boot_std": 3.2091058740210916,
+      "ci_lo": 27.58455172413793,
+      "ci_hi": 40.10928086798854
+    },
+    "cer": {
+      "point": 18.861940298507463,
+      "boot_mean": 18.804110496347,
+      "boot_std": 1.963643196586643,
+      "ci_lo": 14.855627093526687,
+      "ci_hi": 22.603653582009024
+    },
+    "semscore": {
+      "point": 0.6256148789722759,
+      "boot_mean": 0.625065220946088,
+      "boot_std": 0.029820619443303182,
+      "ci_lo": 0.5655497867300605,
+      "ci_hi": 0.6844910223054915
+    },
+    "raw_wer": {
+      "point": 94.76486246672582,
+      "boot_mean": 94.76325152871041,
+      "boot_std": 0.9493642728928476,
+      "ci_lo": 92.90499216902985,
+      "ci_hi": 96.64604110003022
+    },
+    "raw_cer": {
+      "point": 82.00110762414621,
+      "boot_mean": 81.99705448174984,
+      "boot_std": 0.5092429557609521,
+      "ci_lo": 80.99762002563918,
+      "ci_hi": 82.95831023546776
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Wav2Vec2-Base-960h",
+    "stage": "Zero-shot CTC",
+    "subset": "EN",
+    "cells": [
+      "zs_w2v2_base960h_en"
+    ]
+  },
+  "zs_w2v2_lv60_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 15.45138888888889,
+      "boot_mean": 15.440064631951119,
+      "boot_std": 1.7265933241234415,
+      "ci_lo": 12.18667363470081,
+      "ci_hi": 18.900689692527127
+    },
+    "cer": {
+      "point": 8.30223880597015,
+      "boot_mean": 8.241660408183233,
+      "boot_std": 1.334861886856767,
+      "ci_lo": 5.849971652008984,
+      "ci_hi": 10.97700291799992
+    },
+    "semscore": {
+      "point": 0.7579732948484329,
+      "boot_mean": 0.7573902406891664,
+      "boot_std": 0.02223070129857518,
+      "ci_lo": 0.7136546220415487,
+      "ci_hi": 0.7995859650339787
+    },
+    "raw_wer": {
+      "point": 92.7240461401952,
+      "boot_mean": 92.70311500588514,
+      "boot_std": 0.7283820113530298,
+      "ci_lo": 91.24304851445602,
+      "ci_hi": 94.07429322813938
+    },
+    "raw_cer": {
+      "point": 79.76739892929666,
+      "boot_mean": 79.75447364991642,
+      "boot_std": 0.4453285712159294,
+      "ci_lo": 78.90453732887991,
+      "ci_hi": 80.64313403313308
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Wav2Vec2-LV60",
+    "stage": "Zero-shot CTC",
+    "subset": "EN",
+    "cells": [
+      "zs_w2v2_lv60_en"
+    ]
+  },
+  "zs_w2v2_xlsr53_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 74.19668938656281,
+      "boot_mean": 74.12798210413497,
+      "boot_std": 2.271181478455667,
+      "ci_lo": 69.59670602909921,
+      "ci_hi": 78.58829143092773
+    },
+    "cer": {
+      "point": 37.60772147535333,
+      "boot_mean": 37.61291443391401,
+      "boot_std": 1.8860937242309284,
+      "ci_lo": 34.109687718109605,
+      "ci_hi": 41.54156639260909
+    },
+    "semscore": {
+      "point": 0.6936302051732415,
+      "boot_mean": 0.6933608000898048,
+      "boot_std": 0.024137039625571892,
+      "ci_lo": 0.6478368514462521,
+      "ci_hi": 0.741672508046031
+    },
+    "raw_wer": {
+      "point": 76.00391772771793,
+      "boot_mean": 75.93040860406956,
+      "boot_std": 2.0642481762626343,
+      "ci_lo": 71.54804447815475,
+      "ci_hi": 79.90625
+    },
+    "raw_cer": {
+      "point": 38.48396501457726,
+      "boot_mean": 38.48533355727243,
+      "boot_std": 1.7966329421705773,
+      "ci_lo": 35.304830866164174,
+      "ci_hi": 42.24635032103163
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Wav2Vec2-XLSR53-DE",
+    "stage": "Zero-shot CTC",
+    "subset": "DE",
+    "cells": [
+      "zs_w2v2_xlsr53_de"
+    ]
+  },
+  "s1_base_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 8.59375,
+      "boot_mean": 8.553642327466985,
+      "boot_std": 1.5439802140357122,
+      "ci_lo": 5.716268917417451,
+      "ci_hi": 11.708975087477944
+    },
+    "cer": {
+      "point": 5.279850746268656,
+      "boot_mean": 5.204338478838536,
+      "boot_std": 1.2507032481010092,
+      "ci_lo": 3.0950442799646845,
+      "ci_hi": 7.835966851287314
+    },
+    "semscore": {
+      "point": 0.9396253018998183,
+      "boot_mean": 0.9394037354826353,
+      "boot_std": 0.01281519704802059,
+      "ci_lo": 0.9116854236962704,
+      "ci_hi": 0.9625285164094888
+    },
+    "raw_wer": {
+      "point": 14.995563442768411,
+      "boot_mean": 14.914119988080522,
+      "boot_std": 1.6329283291768946,
+      "ci_lo": 11.802693711853179,
+      "ci_hi": 18.059731226283084
+    },
+    "raw_cer": {
+      "point": 6.793428096732508,
+      "boot_mean": 6.705299382254543,
+      "boot_std": 1.2347750074018078,
+      "ci_lo": 4.596319408331889,
+      "ci_hi": 9.2684794251183
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "English-only FT",
+    "subset": "EN",
+    "cells": [
+      "s1_base_en"
+    ]
+  },
+  "s1_base_de_a2": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 60.27263875365141,
+      "boot_mean": 60.33980387535412,
+      "boot_std": 3.0840953976944525,
+      "ci_lo": 54.955791743684536,
+      "ci_hi": 66.830936217377
+    },
+    "cer": {
+      "point": 36.004825922095826,
+      "boot_mean": 36.041844995744306,
+      "boot_std": 1.8551025749012664,
+      "ci_lo": 32.74739290535677,
+      "ci_hi": 39.9308518755979
+    },
+    "semscore": {
+      "point": 0.7300496070008529,
+      "boot_mean": 0.7312272195768983,
+      "boot_std": 0.02433979432417265,
+      "ci_lo": 0.6822611909163626,
+      "ci_hi": 0.7780230995463697
+    },
+    "raw_wer": {
+      "point": 71.4005876591577,
+      "boot_mean": 71.48548773575418,
+      "boot_std": 2.584479506160516,
+      "ci_lo": 66.7211925244334,
+      "ci_hi": 76.9235668789809
+    },
+    "raw_cer": {
+      "point": 40.644829360315555,
+      "boot_mean": 40.68424516802044,
+      "boot_std": 1.9959163151242252,
+      "ci_lo": 37.1492660762847,
+      "ci_hi": 44.983330706718235
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "English-only FT (DE transfer eval)",
+    "subset": "DE",
+    "cells": [
+      "s1_base_de_a2"
+    ]
+  },
+  "s1_small_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 6.25,
+      "boot_mean": 6.226726900931879,
+      "boot_std": 1.3055943833762609,
+      "ci_lo": 3.870095902353967,
+      "ci_hi": 8.996309562574622
+    },
+    "cer": {
+      "point": 3.7686567164179103,
+      "boot_mean": 3.713119607178701,
+      "boot_std": 1.1269124714955063,
+      "ci_lo": 1.7505073379625546,
+      "ci_hi": 6.094313133446676
+    },
+    "semscore": {
+      "point": 0.9526448477632724,
+      "boot_mean": 0.9522222377036053,
+      "boot_std": 0.0125280028968384,
+      "ci_lo": 0.926564337965101,
+      "ci_hi": 0.9741657491236065
+    },
+    "raw_wer": {
+      "point": 11.978704525288377,
+      "boot_mean": 11.950604480742273,
+      "boot_std": 1.4796344160753419,
+      "ci_lo": 9.359681055944385,
+      "ci_hi": 14.83386883843309
+    },
+    "raw_cer": {
+      "point": 5.20583348717002,
+      "boot_mean": 5.148038024841812,
+      "boot_std": 1.1146725009374594,
+      "ci_lo": 3.1941803459128852,
+      "ci_hi": 7.515046197488665
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "English-only FT",
+    "subset": "EN",
+    "cells": [
+      "s1_small_en"
+    ]
+  },
+  "s1_small_de_a2": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 54.040895813047705,
+      "boot_mean": 54.04602376567904,
+      "boot_std": 4.368244042574763,
+      "ci_lo": 45.64746138990807,
+      "ci_hi": 62.19766849640654
+    },
+    "cer": {
+      "point": 35.74629438124784,
+      "boot_mean": 35.78780464188142,
+      "boot_std": 4.259212377096523,
+      "ci_lo": 27.580022109585165,
+      "ci_hi": 44.616787773093186
+    },
+    "semscore": {
+      "point": 0.7486276187394795,
+      "boot_mean": 0.7494283371834378,
+      "boot_std": 0.02649518839429135,
+      "ci_lo": 0.6974069810227344,
+      "ci_hi": 0.8027257957740833
+    },
+    "raw_wer": {
+      "point": 68.16846229187071,
+      "boot_mean": 68.24848291810747,
+      "boot_std": 4.358598930716767,
+      "ci_lo": 59.55935059610218,
+      "ci_hi": 76.01698236859079
+    },
+    "raw_cer": {
+      "point": 39.73589435774309,
+      "boot_mean": 39.81415638968714,
+      "boot_std": 4.265925667171188,
+      "ci_lo": 31.693791504532566,
+      "ci_hi": 48.5918244476521
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "English-only FT (DE transfer eval)",
+    "subset": "DE",
+    "cells": [
+      "s1_small_de_a2"
+    ]
+  },
+  "s1_medium_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 4.513888888888888,
+      "boot_mean": 4.458627339971427,
+      "boot_std": 1.3118861377776545,
+      "ci_lo": 2.120061604392661,
+      "ci_hi": 7.201331997406731
+    },
+    "cer": {
+      "point": 3.0223880597014925,
+      "boot_mean": 2.9570236196294117,
+      "boot_std": 1.1496593310325345,
+      "ci_lo": 1.066990329147183,
+      "ci_hi": 5.479582778495537
+    },
+    "semscore": {
+      "point": 0.964691477182966,
+      "boot_mean": 0.9645786230866439,
+      "boot_std": 0.011914722448249008,
+      "ci_lo": 0.9397715138880393,
+      "ci_hi": 0.9855130696812502
+    },
+    "raw_wer": {
+      "point": 7.71960958296362,
+      "boot_mean": 7.661391641997108,
+      "boot_std": 1.4321805454657461,
+      "ci_lo": 4.959920682015982,
+      "ci_hi": 10.494154292541388
+    },
+    "raw_cer": {
+      "point": 3.821303304412036,
+      "boot_mean": 3.7558483158797373,
+      "boot_std": 1.1590784239008776,
+      "ci_lo": 1.8592602949980856,
+      "ci_hi": 6.239304010840271
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "English-only FT",
+    "subset": "EN",
+    "cells": [
+      "s1_medium_en"
+    ]
+  },
+  "s1_medium_de_a2": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 45.277507302823764,
+      "boot_mean": 45.403763033266344,
+      "boot_std": 3.3096107530100967,
+      "ci_lo": 39.129707373846536,
+      "ci_hi": 51.75591737724199
+    },
+    "cer": {
+      "point": 27.025163736642536,
+      "boot_mean": 27.139624433293736,
+      "boot_std": 2.760480813924386,
+      "ci_lo": 21.884533126730336,
+      "ci_hi": 32.66150190915776
+    },
+    "semscore": {
+      "point": 0.7908163549084413,
+      "boot_mean": 0.7912094226197194,
+      "boot_std": 0.02295383470060277,
+      "ci_lo": 0.744388757351982,
+      "ci_hi": 0.8350512211848246
+    },
+    "raw_wer": {
+      "point": 61.90009794319295,
+      "boot_mean": 62.12075141828206,
+      "boot_std": 3.932423153846502,
+      "ci_lo": 54.32191865865335,
+      "ci_hi": 69.57832267622577
+    },
+    "raw_cer": {
+      "point": 31.94992282627337,
+      "boot_mean": 32.11067876851127,
+      "boot_std": 2.944031917035269,
+      "ci_lo": 26.222774602389343,
+      "ci_hi": 37.96059778848422
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "English-only FT (DE transfer eval)",
+    "subset": "DE",
+    "cells": [
+      "s1_medium_de_a2"
+    ]
+  },
+  "s1_largev3_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 6.163194444444445,
+      "boot_mean": 6.10911900188659,
+      "boot_std": 1.3227247102970268,
+      "ci_lo": 3.686451178158421,
+      "ci_hi": 8.93185247693913
+    },
+    "cer": {
+      "point": 3.5074626865671643,
+      "boot_mean": 3.427160009491955,
+      "boot_std": 1.0521173912603163,
+      "ci_lo": 1.6248173942585358,
+      "ci_hi": 5.769525487992496
+    },
+    "semscore": {
+      "point": 0.9514757873347173,
+      "boot_mean": 0.9511699969788583,
+      "boot_std": 0.011118129592895723,
+      "ci_lo": 0.926567409832317,
+      "ci_hi": 0.9709834296471225
+    },
+    "raw_wer": {
+      "point": 14.374445430346054,
+      "boot_mean": 14.309695707755084,
+      "boot_std": 1.436169703443264,
+      "ci_lo": 11.684552526544215,
+      "ci_hi": 17.262437360899476
+    },
+    "raw_cer": {
+      "point": 5.5381207310319365,
+      "boot_mean": 5.450208515695646,
+      "boot_std": 1.010752807571205,
+      "ci_lo": 3.6813633479109775,
+      "ci_hi": 7.66558827224023
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "English-only FT",
+    "subset": "EN",
+    "cells": [
+      "s1_largev3_en"
+    ]
+  },
+  "s1_largev3_de_a2": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 39.53261927945472,
+      "boot_mean": 39.563441932125166,
+      "boot_std": 3.382877324439736,
+      "ci_lo": 33.725199163329066,
+      "ci_hi": 46.63935848446489
+    },
+    "cer": {
+      "point": 24.12961047914512,
+      "boot_mean": 24.168624149232016,
+      "boot_std": 3.043322875121225,
+      "ci_lo": 18.866441669322658,
+      "ci_hi": 30.74787946272741
+    },
+    "semscore": {
+      "point": 0.7813875212481147,
+      "boot_mean": 0.7821036781676506,
+      "boot_std": 0.0269388405028769,
+      "ci_lo": 0.7288459254918914,
+      "ci_hi": 0.8320276966024386
+    },
+    "raw_wer": {
+      "point": 56.31733594515181,
+      "boot_mean": 56.42895103593194,
+      "boot_std": 4.127858271678768,
+      "ci_lo": 48.39941442797403,
+      "ci_hi": 64.43412538010828
+    },
+    "raw_cer": {
+      "point": 28.691476590636256,
+      "boot_mean": 28.763882024158725,
+      "boot_std": 3.152077992253187,
+      "ci_lo": 23.16393572912154,
+      "ci_hi": 35.38647432977269
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "English-only FT (DE transfer eval)",
+    "subset": "DE",
+    "cells": [
+      "s1_largev3_de_a2"
+    ]
+  },
+  "de_only_base_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 54.81986368062317,
+      "boot_mean": 54.71300336125679,
+      "boot_std": 3.045946390030674,
+      "ci_lo": 48.58844944424826,
+      "ci_hi": 61.11664862306284
+    },
+    "cer": {
+      "point": 31.092726645984143,
+      "boot_mean": 31.045270509963544,
+      "boot_std": 2.110497942669371,
+      "ci_lo": 27.024194751732797,
+      "ci_hi": 35.53305807978007
+    },
+    "semscore": {
+      "point": 0.8010970926598499,
+      "boot_mean": 0.8021907535618858,
+      "boot_std": 0.023896370767463166,
+      "ci_lo": 0.7550351835983364,
+      "ci_hi": 0.8494446950719545
+    },
+    "raw_wer": {
+      "point": 58.86385896180215,
+      "boot_mean": 58.78763493734277,
+      "boot_std": 3.346060411826667,
+      "ci_lo": 52.252162877162874,
+      "ci_hi": 65.57619351656666
+    },
+    "raw_cer": {
+      "point": 32.275767449837076,
+      "boot_mean": 32.23764016580158,
+      "boot_std": 2.076764175013146,
+      "ci_lo": 28.319082908163942,
+      "ci_hi": 36.634188802829854
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "German-only FT",
+    "subset": "DE",
+    "cells": [
+      "de_only_base_de"
+    ]
+  },
+  "de_only_small_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 54.040895813047705,
+      "boot_mean": 53.952617612977335,
+      "boot_std": 8.752885167004314,
+      "ci_lo": 40.03759987717267,
+      "ci_hi": 72.22203916069907
+    },
+    "cer": {
+      "point": 31.67873147190624,
+      "boot_mean": 31.677782127164363,
+      "boot_std": 5.336585673841764,
+      "ci_lo": 22.82603005672859,
+      "ci_hi": 42.6997631065556
+    },
+    "semscore": {
+      "point": 0.8299866538298758,
+      "boot_mean": 0.8312066337827004,
+      "boot_std": 0.02898885339132983,
+      "ci_lo": 0.7753716355287714,
+      "ci_hi": 0.883997140236591
+    },
+    "raw_wer": {
+      "point": 57.68854064642507,
+      "boot_mean": 57.58576256715829,
+      "boot_std": 8.55319066748769,
+      "ci_lo": 44.65232225178205,
+      "ci_hi": 75.06504966999302
+    },
+    "raw_cer": {
+      "point": 32.498713771222775,
+      "boot_mean": 32.49612502044666,
+      "boot_std": 5.245476016473974,
+      "ci_lo": 23.802414062967394,
+      "ci_hi": 43.24688608255875
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "German-only FT",
+    "subset": "DE",
+    "cells": [
+      "de_only_small_de"
+    ]
+  },
+  "de_only_medium_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 42.648490749756576,
+      "boot_mean": 42.525959413295716,
+      "boot_std": 2.5652655794631976,
+      "ci_lo": 37.5112569990325,
+      "ci_hi": 47.994515127229015
+    },
+    "cer": {
+      "point": 23.87107893829714,
+      "boot_mean": 23.862538877979656,
+      "boot_std": 2.091546770971828,
+      "ci_lo": 20.258812676543975,
+      "ci_hi": 28.297511571871645
+    },
+    "semscore": {
+      "point": 0.8524236694762581,
+      "boot_mean": 0.8533937087906035,
+      "boot_std": 0.02153138758479377,
+      "ci_lo": 0.8091594747414714,
+      "ci_hi": 0.8931987724806133
+    },
+    "raw_wer": {
+      "point": 45.93535749265426,
+      "boot_mean": 45.803920159852964,
+      "boot_std": 2.7149238849122574,
+      "ci_lo": 40.49993972999036,
+      "ci_hi": 51.214689446463744
+    },
+    "raw_cer": {
+      "point": 24.626993654604696,
+      "boot_mean": 24.61431556430479,
+      "boot_std": 2.0483557528132885,
+      "ci_lo": 21.252434812985463,
+      "ci_hi": 29.07661496305585
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "German-only FT",
+    "subset": "DE",
+    "cells": [
+      "de_only_medium_de"
+    ]
+  },
+  "de_only_largev3_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 40.99318403115871,
+      "boot_mean": 40.96126890892526,
+      "boot_std": 2.1972712922556275,
+      "ci_lo": 36.78850086095566,
+      "ci_hi": 45.42812084032641
+    },
+    "cer": {
+      "point": 23.233367804205447,
+      "boot_mean": 23.26892360987552,
+      "boot_std": 1.8967940942418615,
+      "ci_lo": 19.836085701811598,
+      "ci_hi": 27.38337786138289
+    },
+    "semscore": {
+      "point": 0.8618595756982502,
+      "boot_mean": 0.862743891830507,
+      "boot_std": 0.020047920931473236,
+      "ci_lo": 0.8219513331196809,
+      "ci_hi": 0.8988617053157405
+    },
+    "raw_wer": {
+      "point": 44.95592556317336,
+      "boot_mean": 44.9351004992337,
+      "boot_std": 2.4690655883519668,
+      "ci_lo": 40.41647395326193,
+      "ci_hi": 50.184922855939966
+    },
+    "raw_cer": {
+      "point": 24.09535242668496,
+      "boot_mean": 24.131280604148536,
+      "boot_std": 1.832731417371509,
+      "ci_lo": 21.028596250882963,
+      "ci_hi": 28.2701295107024
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "German-only FT",
+    "subset": "DE",
+    "cells": [
+      "de_only_largev3_de"
+    ]
+  },
+  "s2_base_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 7.986111111111111,
+      "boot_mean": 7.917025599584271,
+      "boot_std": 1.4904943837609248,
+      "ci_lo": 5.258124777822456,
+      "ci_hi": 10.939910691869013
+    },
+    "cer": {
+      "point": 4.981343283582089,
+      "boot_mean": 4.88828784033961,
+      "boot_std": 1.2286922893915433,
+      "ci_lo": 2.768476917892845,
+      "ci_hi": 7.456346245244596
+    },
+    "semscore": {
+      "point": 0.9443316004024103,
+      "boot_mean": 0.9443900139566797,
+      "boot_std": 0.012022995258454043,
+      "ci_lo": 0.9191221021903822,
+      "ci_hi": 0.9654756730064177
+    },
+    "raw_wer": {
+      "point": 14.906832298136646,
+      "boot_mean": 14.837185984266075,
+      "boot_std": 1.6417593537524076,
+      "ci_lo": 11.833517996732313,
+      "ci_hi": 18.11098364402832
+    },
+    "raw_cer": {
+      "point": 6.6088240723647775,
+      "boot_mean": 6.51443850848528,
+      "boot_std": 1.2324788175520178,
+      "ci_lo": 4.363030333219028,
+      "ci_hi": 9.0306026472583
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "EN→EN+DE continuation",
+    "subset": "EN",
+    "cells": [
+      "s2_base_en"
+    ]
+  },
+  "s2_base_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 54.722492697176236,
+      "boot_mean": 54.65597799059201,
+      "boot_std": 2.2496594680638835,
+      "ci_lo": 49.91242751151288,
+      "ci_hi": 58.816872697084115
+    },
+    "cer": {
+      "point": 30.937607721475352,
+      "boot_mean": 30.94621878259086,
+      "boot_std": 1.3760349674558543,
+      "ci_lo": 28.110393454808992,
+      "ci_hi": 33.8005556709597
+    },
+    "semscore": {
+      "point": 0.7949091972489106,
+      "boot_mean": 0.7953270963987237,
+      "boot_std": 0.024034860899236895,
+      "ci_lo": 0.7475537879490539,
+      "ci_hi": 0.8411365466878603
+    },
+    "raw_wer": {
+      "point": 58.86385896180215,
+      "boot_mean": 58.831683033984504,
+      "boot_std": 2.6980622966461225,
+      "ci_lo": 53.35614139814545,
+      "ci_hi": 63.83342143517907
+    },
+    "raw_cer": {
+      "point": 32.498713771222775,
+      "boot_mean": 32.50730616410736,
+      "boot_std": 1.4839362832377434,
+      "ci_lo": 29.6960003820194,
+      "ci_hi": 35.464440515055415
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "EN→EN+DE continuation",
+    "subset": "DE",
+    "cells": [
+      "s2_base_de"
+    ]
+  },
+  "s2_base_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 30.013767783386875,
+      "boot_mean": 29.684762036642592,
+      "boot_std": 3.4896568607895957,
+      "ci_lo": 22.82804449610744,
+      "ci_hi": 36.107341013136946
+    },
+    "cer": {
+      "point": 18.47339186525712,
+      "boot_mean": 18.293226313931118,
+      "boot_std": 1.9361192785988457,
+      "ci_lo": 14.347701073516472,
+      "ci_hi": 21.941750985510456
+    },
+    "semscore": {
+      "point": 0.9043453235021779,
+      "boot_mean": 0.9040335618943816,
+      "boot_std": 0.012301511924302417,
+      "ci_lo": 0.8805547171652737,
+      "ci_hi": 0.9281267973161499
+    },
+    "raw_wer": {
+      "point": 35.80074487895717,
+      "boot_mean": 35.546807450699106,
+      "boot_std": 3.354647279341602,
+      "ci_lo": 28.86923392485904,
+      "ci_hi": 41.898831089261236
+    },
+    "raw_cer": {
+      "point": 20.03022759601707,
+      "boot_mean": 19.863958242598617,
+      "boot_std": 1.9485555793563771,
+      "ci_lo": 15.996758166094372,
+      "ci_hi": 23.539485213551995
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "EN→EN+DE continuation",
+    "subset": "Combined",
+    "cells": [
+      "s2_base_en",
+      "s2_base_de"
+    ]
+  },
+  "s2_small_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 5.381944444444445,
+      "boot_mean": 5.324349293501165,
+      "boot_std": 1.310447630652069,
+      "ci_lo": 2.873988342738343,
+      "ci_hi": 8.060864413178853
+    },
+    "cer": {
+      "point": 3.4141791044776117,
+      "boot_mean": 3.351700824035112,
+      "boot_std": 1.0534293176434533,
+      "ci_lo": 1.5499011645094054,
+      "ci_hi": 5.558590973525202
+    },
+    "semscore": {
+      "point": 0.9562783918988246,
+      "boot_mean": 0.9560443322753104,
+      "boot_std": 0.013200282309943962,
+      "ci_lo": 0.928631242353899,
+      "ci_hi": 0.9789935639951952
+    },
+    "raw_wer": {
+      "point": 10.913930789707187,
+      "boot_mean": 10.840768276555655,
+      "boot_std": 1.475963527976748,
+      "ci_lo": 8.041880822357854,
+      "ci_hi": 13.793747384011075
+    },
+    "raw_cer": {
+      "point": 4.781244231124238,
+      "boot_mean": 4.715340758659337,
+      "boot_std": 1.0399960072082215,
+      "ci_lo": 2.8549903358215016,
+      "ci_hi": 6.890406525578055
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "EN→EN+DE continuation",
+    "subset": "EN",
+    "cells": [
+      "s2_small_en"
+    ]
+  },
+  "s2_small_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 48.00389483933788,
+      "boot_mean": 48.00216137749534,
+      "boot_std": 4.012088311141625,
+      "ci_lo": 40.71984278000326,
+      "ci_hi": 56.26875560010327
+    },
+    "cer": {
+      "point": 27.231988969320923,
+      "boot_mean": 27.230610604967094,
+      "boot_std": 2.4559995678688096,
+      "ci_lo": 22.632282758678066,
+      "ci_hi": 32.10624047524422
+    },
+    "semscore": {
+      "point": 0.8101241518008081,
+      "boot_mean": 0.8109762562842745,
+      "boot_std": 0.025002146448149427,
+      "ci_lo": 0.7610911483239187,
+      "ci_hi": 0.8591869149553149
+    },
+    "raw_wer": {
+      "point": 53.86875612144956,
+      "boot_mean": 53.82642810443547,
+      "boot_std": 4.023034581963684,
+      "ci_lo": 46.65687052346771,
+      "ci_hi": 61.835689091160404
+    },
+    "raw_cer": {
+      "point": 28.98302178014063,
+      "boot_mean": 28.9742194157592,
+      "boot_std": 2.49290875878773,
+      "ci_lo": 24.358754152864698,
+      "ci_hi": 34.32500338877651
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "EN→EN+DE continuation",
+    "subset": "DE",
+    "cells": [
+      "s2_small_de"
+    ]
+  },
+  "s2_small_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 25.470399265718218,
+      "boot_mean": 25.160373697047643,
+      "boot_std": 3.336324694528539,
+      "ci_lo": 18.64212002951227,
+      "ci_hi": 31.794535158152957
+    },
+    "cer": {
+      "point": 15.794660455115569,
+      "boot_mean": 15.621533439544537,
+      "boot_std": 2.0758813894521033,
+      "ci_lo": 11.591930283689107,
+      "ci_hi": 19.883860606911913
+    },
+    "semscore": {
+      "point": 0.9171666938444258,
+      "boot_mean": 0.9170022475291306,
+      "boot_std": 0.013179128624931447,
+      "ci_lo": 0.8892153160279276,
+      "ci_hi": 0.9404146570266342
+    },
+    "raw_wer": {
+      "point": 31.331471135940408,
+      "boot_mean": 31.109112460324877,
+      "boot_std": 3.4337666597681014,
+      "ci_lo": 24.289276691598324,
+      "ci_hi": 37.935521617304936
+    },
+    "raw_cer": {
+      "point": 17.327524893314365,
+      "boot_mean": 17.175768653882457,
+      "boot_std": 2.1021566729621277,
+      "ci_lo": 13.078365333965445,
+      "ci_hi": 21.46743993732912
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "EN→EN+DE continuation",
+    "subset": "Combined",
+    "cells": [
+      "s2_small_en",
+      "s2_small_de"
+    ]
+  },
+  "s2_medium_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 4.861111111111112,
+      "boot_mean": 4.810964391327187,
+      "boot_std": 1.505768668909213,
+      "ci_lo": 2.163950925846245,
+      "ci_hi": 8.079598017530111
+    },
+    "cer": {
+      "point": 3.2089552238805967,
+      "boot_mean": 3.1484764172942095,
+      "boot_std": 1.1737152917421205,
+      "ci_lo": 1.1931593601368415,
+      "ci_hi": 5.734115366500686
+    },
+    "semscore": {
+      "point": 0.9609451922229849,
+      "boot_mean": 0.9606620791179057,
+      "boot_std": 0.013749843814680045,
+      "ci_lo": 0.9315500210881089,
+      "ci_hi": 0.9849320757417724
+    },
+    "raw_wer": {
+      "point": 7.9858030168589185,
+      "boot_mean": 7.938656991222426,
+      "boot_std": 1.6329541919473096,
+      "ci_lo": 4.973285938100889,
+      "ci_hi": 11.19182264679284
+    },
+    "raw_cer": {
+      "point": 4.0059073287797675,
+      "boot_mean": 3.945459560753886,
+      "boot_std": 1.1823194898493918,
+      "ci_lo": 1.912248315828841,
+      "ci_hi": 6.470025431265763
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "EN→EN+DE continuation",
+    "subset": "EN",
+    "cells": [
+      "s2_medium_en"
+    ]
+  },
+  "s2_medium_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 44.69328140214216,
+      "boot_mean": 44.68043197184459,
+      "boot_std": 2.8797438912520774,
+      "ci_lo": 39.45273579917064,
+      "ci_hi": 50.52894434709046
+    },
+    "cer": {
+      "point": 25.715270596346084,
+      "boot_mean": 25.714890200857777,
+      "boot_std": 2.1698927495179774,
+      "ci_lo": 21.8334453645286,
+      "ci_hi": 30.28035388329506
+    },
+    "semscore": {
+      "point": 0.824490340916734,
+      "boot_mean": 0.8256302439295933,
+      "boot_std": 0.022697380440799136,
+      "ci_lo": 0.7786632646855555,
+      "ci_hi": 0.8701684927861941
+    },
+    "raw_wer": {
+      "point": 57.492654260528894,
+      "boot_mean": 57.57425281689821,
+      "boot_std": 3.119157972636174,
+      "ci_lo": 51.383578424617895,
+      "ci_hi": 63.468274194159925
+    },
+    "raw_cer": {
+      "point": 29.308866403704336,
+      "boot_mean": 29.335338436289145,
+      "boot_std": 2.1333969014946095,
+      "ci_lo": 25.290998537492094,
+      "ci_hi": 33.82688685621705
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "EN→EN+DE continuation",
+    "subset": "DE",
+    "cells": [
+      "s2_medium_de"
+    ]
+  },
+  "s2_medium_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 23.634694814134924,
+      "boot_mean": 23.410710335620816,
+      "boot_std": 2.9210748876985453,
+      "ci_lo": 17.501217885847275,
+      "ci_hi": 29.022786951694485
+    },
+    "cer": {
+      "point": 14.907722630352982,
+      "boot_mean": 14.816334570115753,
+      "boot_std": 1.84576632425645,
+      "ci_lo": 11.064271464816951,
+      "ci_hi": 18.550303995502258
+    },
+    "semscore": {
+      "point": 0.9244291052537065,
+      "boot_mean": 0.9241921750724211,
+      "boot_std": 0.01315236991020841,
+      "ci_lo": 0.8970480829123145,
+      "ci_hi": 0.9481683526253721
+    },
+    "raw_wer": {
+      "point": 31.517690875232773,
+      "boot_mean": 31.249164118486497,
+      "boot_std": 3.591794092037405,
+      "ci_lo": 24.051292546461987,
+      "ci_hi": 37.85880523380523
+    },
+    "raw_cer": {
+      "point": 17.123044096728307,
+      "boot_mean": 17.01009643639785,
+      "boot_std": 1.9752131772587194,
+      "ci_lo": 13.027473726359657,
+      "ci_hi": 20.80572764875503
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "EN→EN+DE continuation",
+    "subset": "Combined",
+    "cells": [
+      "s2_medium_en",
+      "s2_medium_de"
+    ]
+  },
+  "s2_largev3_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 5.815972222222222,
+      "boot_mean": 5.7571646300535075,
+      "boot_std": 1.2743918583915796,
+      "ci_lo": 3.4097904530040863,
+      "ci_hi": 8.453232278609162
+    },
+    "cer": {
+      "point": 3.376865671641791,
+      "boot_mean": 3.295630904902552,
+      "boot_std": 1.035604907582935,
+      "ci_lo": 1.4990223357354977,
+      "ci_hi": 5.566884301292408
+    },
+    "semscore": {
+      "point": 0.9555643779727129,
+      "boot_mean": 0.9552741065036792,
+      "boot_std": 0.00947587156152393,
+      "ci_lo": 0.9351527312340645,
+      "ci_hi": 0.971940557558376
+    },
+    "raw_wer": {
+      "point": 13.220940550133097,
+      "boot_mean": 13.135210998307274,
+      "boot_std": 1.436566036665922,
+      "ci_lo": 10.499737762237762,
+      "ci_hi": 16.08091150647846
+    },
+    "raw_cer": {
+      "point": 5.298135499353886,
+      "boot_mean": 5.207526438239187,
+      "boot_std": 1.008575847446038,
+      "ci_lo": 3.494134936567949,
+      "ci_hi": 7.42662794514432
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "EN→EN+DE continuation",
+    "subset": "EN",
+    "cells": [
+      "s2_largev3_en"
+    ]
+  },
+  "s2_largev3_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 40.40895813047712,
+      "boot_mean": 40.45639205463155,
+      "boot_std": 3.147101356994618,
+      "ci_lo": 34.92140851710414,
+      "ci_hi": 47.023463243423095
+    },
+    "cer": {
+      "point": 24.681144432954152,
+      "boot_mean": 24.741672558762463,
+      "boot_std": 2.969629626019799,
+      "ci_lo": 19.47127517972575,
+      "ci_hi": 30.925838405055565
+    },
+    "semscore": {
+      "point": 0.7870214008971265,
+      "boot_mean": 0.7877057799422427,
+      "boot_std": 0.02685916932000638,
+      "ci_lo": 0.7333808644233566,
+      "ci_hi": 0.8372562963123384
+    },
+    "raw_wer": {
+      "point": 53.08521057786484,
+      "boot_mean": 53.20221812484726,
+      "boot_std": 4.410113316792235,
+      "ci_lo": 44.98770245784097,
+      "ci_hi": 61.984809628048836
+    },
+    "raw_cer": {
+      "point": 28.091236494597837,
+      "boot_mean": 28.182987525302906,
+      "boot_std": 3.219954336375788,
+      "ci_lo": 22.34494599311557,
+      "ci_hi": 34.92415630857248
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "EN→EN+DE continuation",
+    "subset": "DE",
+    "cells": [
+      "s2_largev3_de"
+    ]
+  },
+  "s2_largev3_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 22.120238641578705,
+      "boot_mean": 21.868942955509002,
+      "boot_std": 2.6421274127107695,
+      "ci_lo": 16.571260208126166,
+      "ci_hi": 27.273601398601397
+    },
+    "cer": {
+      "point": 14.45081526608135,
+      "boot_mean": 14.294341650070951,
+      "boot_std": 2.00190097584097,
+      "ci_lo": 10.614248077341522,
+      "ci_hi": 18.32313493206835
+    },
+    "semscore": {
+      "point": 0.9104613277693869,
+      "boot_mean": 0.9103252436136695,
+      "boot_std": 0.011931694989924201,
+      "ci_lo": 0.8870945206620324,
+      "ci_hi": 0.9338039032275408
+    },
+    "raw_wer": {
+      "point": 32.16945996275605,
+      "boot_mean": 31.946364481545636,
+      "boot_std": 3.114662209414168,
+      "ci_lo": 25.746562965441033,
+      "ci_hi": 38.042053571428575
+    },
+    "raw_cer": {
+      "point": 17.11415362731152,
+      "boot_mean": 16.97334117231788,
+      "boot_std": 2.0973670660518313,
+      "ci_lo": 13.126392171570732,
+      "ci_hi": 21.15958511559069
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "EN→EN+DE continuation",
+    "subset": "Combined",
+    "cells": [
+      "s2_largev3_en",
+      "s2_largev3_de"
+    ]
+  },
+  "direct_base_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 8.159722222222223,
+      "boot_mean": 8.100773475229769,
+      "boot_std": 1.5885432586791028,
+      "ci_lo": 5.095695366168571,
+      "ci_hi": 11.416245259165613
+    },
+    "cer": {
+      "point": 5.634328358208955,
+      "boot_mean": 5.547888371509041,
+      "boot_std": 1.333997227153261,
+      "ci_lo": 3.179781462311788,
+      "ci_hi": 8.381365155998962
+    },
+    "semscore": {
+      "point": 0.9414639252309616,
+      "boot_mean": 0.9414555280540999,
+      "boot_std": 0.013168895842489526,
+      "ci_lo": 0.9136501353520613,
+      "ci_hi": 0.9648615216979614
+    },
+    "raw_wer": {
+      "point": 14.640638864241348,
+      "boot_mean": 14.562370413991452,
+      "boot_std": 1.6977055892420427,
+      "ci_lo": 11.276919452678694,
+      "ci_hi": 17.98783023966094
+    },
+    "raw_cer": {
+      "point": 7.107254938157652,
+      "boot_mean": 7.015414888175032,
+      "boot_std": 1.3370478111005797,
+      "ci_lo": 4.567522005109135,
+      "ci_hi": 9.771736089578384
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "Direct EN+DE FT",
+    "subset": "EN",
+    "cells": [
+      "direct_base_en"
+    ]
+  },
+  "direct_base_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 56.9620253164557,
+      "boot_mean": 56.85826952982153,
+      "boot_std": 3.3233406821604694,
+      "ci_lo": 50.06635520190688,
+      "ci_hi": 63.17265932274028
+    },
+    "cer": {
+      "point": 33.3678042054464,
+      "boot_mean": 33.33960674109633,
+      "boot_std": 2.162842983913844,
+      "ci_lo": 29.25561321933088,
+      "ci_hi": 38.06972684005952
+    },
+    "semscore": {
+      "point": 0.7934677310680088,
+      "boot_mean": 0.7945085524500984,
+      "boot_std": 0.02408900715005129,
+      "ci_lo": 0.7480479531578327,
+      "ci_hi": 0.8417724283314065
+    },
+    "raw_wer": {
+      "point": 61.90009794319295,
+      "boot_mean": 61.82256486942316,
+      "boot_std": 3.117909399536237,
+      "ci_lo": 55.54357681070275,
+      "ci_hi": 68.06643010427253
+    },
+    "raw_cer": {
+      "point": 34.69387755102041,
+      "boot_mean": 34.674032504034784,
+      "boot_std": 2.0457342243680086,
+      "ci_lo": 30.7610507866619,
+      "ci_hi": 39.18661036273594
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "Direct EN+DE FT",
+    "subset": "DE",
+    "cells": [
+      "direct_base_de"
+    ]
+  },
+  "direct_base_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 31.161083065626432,
+      "boot_mean": 30.803682756528726,
+      "boot_std": 3.7334704338127405,
+      "ci_lo": 23.38027015103485,
+      "ci_hi": 37.95633278145695
+    },
+    "cer": {
+      "point": 20.050170220390612,
+      "boot_mean": 19.86249246699613,
+      "boot_std": 2.185404788048638,
+      "ci_lo": 15.667009617845563,
+      "ci_hi": 23.920145940951812
+    },
+    "semscore": {
+      "point": 0.9018593098915798,
+      "boot_mean": 0.9017857454712962,
+      "boot_std": 0.013013360649499286,
+      "ci_lo": 0.87617311348063,
+      "ci_hi": 0.9262970576089032
+    },
+    "raw_wer": {
+      "point": 37.10428305400372,
+      "boot_mean": 36.79732196710538,
+      "boot_std": 3.5791057859646433,
+      "ci_lo": 29.45719396882188,
+      "ci_hi": 43.59731844042838
+    },
+    "raw_cer": {
+      "point": 21.408250355618776,
+      "boot_mean": 21.232351064956564,
+      "boot_std": 2.132640633439177,
+      "ci_lo": 17.038730807964885,
+      "ci_hi": 25.228713539782714
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Base",
+    "stage": "Direct EN+DE FT",
+    "subset": "Combined",
+    "cells": [
+      "direct_base_en",
+      "direct_base_de"
+    ]
+  },
+  "direct_small_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 4.600694444444445,
+      "boot_mean": 4.549057568125577,
+      "boot_std": 1.1220754557514583,
+      "ci_lo": 2.501680055661491,
+      "ci_hi": 6.927499702389128
+    },
+    "cer": {
+      "point": 3.0597014925373136,
+      "boot_mean": 2.9950590174811724,
+      "boot_std": 0.9703347938721284,
+      "ci_lo": 1.3400841425053611,
+      "ci_hi": 5.1492149104882685
+    },
+    "semscore": {
+      "point": 0.9631969971725574,
+      "boot_mean": 0.9629756257419404,
+      "boot_std": 0.010831345408029304,
+      "ci_lo": 0.9393701624626724,
+      "ci_hi": 0.9820548913226679
+    },
+    "raw_wer": {
+      "point": 9.937888198757763,
+      "boot_mean": 9.870699701696795,
+      "boot_std": 1.2859434821149494,
+      "ci_lo": 7.4829024576919805,
+      "ci_hi": 12.489397639695236
+    },
+    "raw_cer": {
+      "point": 4.412036182388776,
+      "boot_mean": 4.341785755503755,
+      "boot_std": 0.9610404183231344,
+      "ci_lo": 2.7072404213602748,
+      "ci_hi": 6.4507035994426625
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "Direct EN+DE FT",
+    "subset": "EN",
+    "cells": [
+      "direct_small_en"
+    ]
+  },
+  "direct_small_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 46.835443037974684,
+      "boot_mean": 46.79787451731968,
+      "boot_std": 3.928997521799417,
+      "ci_lo": 39.93494307304266,
+      "ci_hi": 54.978156736976274
+    },
+    "cer": {
+      "point": 27.19751809720786,
+      "boot_mean": 27.211889499485586,
+      "boot_std": 2.4691006745380433,
+      "ci_lo": 22.686560400101317,
+      "ci_hi": 32.28127138459441
+    },
+    "semscore": {
+      "point": 0.8583214847665084,
+      "boot_mean": 0.8594635674404472,
+      "boot_std": 0.022929481890700577,
+      "ci_lo": 0.8132453051836867,
+      "ci_hi": 0.9015010633750965
+    },
+    "raw_wer": {
+      "point": 52.203721841332026,
+      "boot_mean": 52.00699901150735,
+      "boot_std": 3.5824676300819918,
+      "ci_lo": 45.353664520085864,
+      "ci_hi": 59.00866688217546
+    },
+    "raw_cer": {
+      "point": 28.434230835191222,
+      "boot_mean": 28.409489111234485,
+      "boot_std": 2.2629271439129024,
+      "ci_lo": 24.203544790334966,
+      "ci_hi": 33.160807091663074
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "Direct EN+DE FT",
+    "subset": "DE",
+    "cells": [
+      "direct_small_de"
+    ]
+  },
+  "direct_small_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 24.50665442863699,
+      "boot_mean": 24.222719543754394,
+      "boot_std": 3.38711242646089,
+      "ci_lo": 17.59671666361807,
+      "ci_hi": 30.94926078788767
+    },
+    "cer": {
+      "point": 15.606522128650779,
+      "boot_mean": 15.42830563973292,
+      "boot_std": 2.054761715452146,
+      "ci_lo": 11.478104703854955,
+      "ci_hi": 19.647004017619928
+    },
+    "semscore": {
+      "point": 0.9351317192047415,
+      "boot_mean": 0.9352507391891008,
+      "boot_std": 0.010626091867915069,
+      "ci_lo": 0.9116366586057653,
+      "ci_hi": 0.9539618938951425
+    },
+    "raw_wer": {
+      "point": 30.027932960893857,
+      "boot_mean": 29.77295762868921,
+      "boot_std": 3.3947110463140744,
+      "ci_lo": 22.810275594450296,
+      "ci_hi": 36.26583526509237
+    },
+    "raw_cer": {
+      "point": 16.865220483641536,
+      "boot_mean": 16.690648619601788,
+      "boot_std": 1.9932030669971514,
+      "ci_lo": 12.76723906431273,
+      "ci_hi": 20.71729708037831
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Small",
+    "stage": "Direct EN+DE FT",
+    "subset": "Combined",
+    "cells": [
+      "direct_small_en",
+      "direct_small_de"
+    ]
+  },
+  "direct_medium_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 4.774305555555555,
+      "boot_mean": 4.703459381188961,
+      "boot_std": 1.3142273191847935,
+      "ci_lo": 2.479825720808073,
+      "ci_hi": 7.458042110781059
+    },
+    "cer": {
+      "point": 2.8171641791044775,
+      "boot_mean": 2.741761939519326,
+      "boot_std": 1.066358569249775,
+      "ci_lo": 1.093220466421885,
+      "ci_hi": 5.0936481293499805
+    },
+    "semscore": {
+      "point": 0.9598876279420577,
+      "boot_mean": 0.959700662634837,
+      "boot_std": 0.013010465882264058,
+      "ci_lo": 0.9318666025100706,
+      "ci_hi": 0.9822570311478697
+    },
+    "raw_wer": {
+      "point": 7.808340727595386,
+      "boot_mean": 7.731296648569105,
+      "boot_std": 1.44488126401327,
+      "ci_lo": 5.0372949953115524,
+      "ci_hi": 10.687040335081294
+    },
+    "raw_cer": {
+      "point": 3.636699280044305,
+      "boot_mean": 3.559391053231035,
+      "boot_std": 1.0835498657055278,
+      "ci_lo": 1.827828366306864,
+      "ci_hi": 5.870026429857708
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "Direct EN+DE FT",
+    "subset": "EN",
+    "cells": [
+      "direct_medium_en"
+    ]
+  },
+  "direct_medium_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 43.135345666991235,
+      "boot_mean": 43.19491715841201,
+      "boot_std": 3.2064969210314995,
+      "ci_lo": 37.195077072213316,
+      "ci_hi": 49.59863041116258
+    },
+    "cer": {
+      "point": 24.543260944501895,
+      "boot_mean": 24.59267391044295,
+      "boot_std": 2.323854875575636,
+      "ci_lo": 20.22387727255597,
+      "ci_hi": 29.318326806229106
+    },
+    "semscore": {
+      "point": 0.8516856957423059,
+      "boot_mean": 0.8524300140518891,
+      "boot_std": 0.02021385339788971,
+      "ci_lo": 0.8104202365208614,
+      "ci_hi": 0.8911855620773216
+    },
+    "raw_wer": {
+      "point": 46.71890303623898,
+      "boot_mean": 46.76183966268902,
+      "boot_std": 2.891740369229434,
+      "ci_lo": 41.578707328462436,
+      "ci_hi": 52.491152899921055
+    },
+    "raw_cer": {
+      "point": 25.31298233579146,
+      "boot_mean": 25.35942716447983,
+      "boot_std": 2.1640887219860785,
+      "ci_lo": 21.48896653898598,
+      "ci_hi": 29.833973095998367
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "Direct EN+DE FT",
+    "subset": "DE",
+    "cells": [
+      "direct_medium_de"
+    ]
+  },
+  "direct_medium_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 22.854520422212023,
+      "boot_mean": 22.628510619855103,
+      "boot_std": 2.8446974391512745,
+      "ci_lo": 17.051844610640785,
+      "ci_hi": 28.378558447382353
+    },
+    "cer": {
+      "point": 14.110374484859346,
+      "boot_mean": 13.993161428379896,
+      "boot_std": 1.7994727111894877,
+      "ci_lo": 10.399084305124356,
+      "ci_hi": 17.64332055675377
+    },
+    "semscore": {
+      "point": 0.9309321812970538,
+      "boot_mean": 0.9308775476137516,
+      "boot_std": 0.012099250696060071,
+      "ci_lo": 0.9058716265773269,
+      "ci_hi": 0.9532380763677434
+    },
+    "raw_wer": {
+      "point": 26.303538175046555,
+      "boot_mean": 26.13006318339215,
+      "boot_std": 2.8632115768966258,
+      "ci_lo": 20.622277621774604,
+      "ci_hi": 31.707857095898643
+    },
+    "raw_cer": {
+      "point": 14.873755334281649,
+      "boot_mean": 14.769553744556761,
+      "boot_std": 1.7474356529459114,
+      "ci_lo": 11.24412561552192,
+      "ci_hi": 18.305371558540685
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Medium",
+    "stage": "Direct EN+DE FT",
+    "subset": "Combined",
+    "cells": [
+      "direct_medium_en",
+      "direct_medium_de"
+    ]
+  },
+  "direct_largev3_en": {
+    "n_utterances": 104,
+    "wer": {
+      "point": 6.510416666666667,
+      "boot_mean": 6.457747795840275,
+      "boot_std": 1.3235787946571467,
+      "ci_lo": 4.014565826330532,
+      "ci_hi": 9.245989886197687
+    },
+    "cer": {
+      "point": 4.0111940298507465,
+      "boot_mean": 3.9329876003343966,
+      "boot_std": 1.150293391530994,
+      "ci_lo": 1.9062198236916994,
+      "ci_hi": 6.420282589295696
+    },
+    "semscore": {
+      "point": 0.9485683747065755,
+      "boot_mean": 0.9482902834033593,
+      "boot_std": 0.01290403445255752,
+      "ci_lo": 0.9199178314552857,
+      "ci_hi": 0.9706079416406842
+    },
+    "raw_wer": {
+      "point": 15.350488021295474,
+      "boot_mean": 15.291320895950987,
+      "boot_std": 1.3946562901442432,
+      "ci_lo": 12.706129530794042,
+      "ci_hi": 18.075680599431895
+    },
+    "raw_cer": {
+      "point": 6.184234816318996,
+      "boot_mean": 6.100198095141949,
+      "boot_std": 1.1024637186138935,
+      "ci_lo": 4.16112071633306,
+      "ci_hi": 8.512523116673611
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "Direct EN+DE FT",
+    "subset": "EN",
+    "cells": [
+      "direct_largev3_en"
+    ]
+  },
+  "direct_largev3_de": {
+    "n_utterances": 38,
+    "wer": {
+      "point": 40.31158714703019,
+      "boot_mean": 40.353157765084006,
+      "boot_std": 2.515035796234766,
+      "ci_lo": 35.50193584198293,
+      "ci_hi": 45.47055137844612
+    },
+    "cer": {
+      "point": 22.699069286452946,
+      "boot_mean": 22.750365046976906,
+      "boot_std": 2.0712254378360417,
+      "ci_lo": 19.050526759110703,
+      "ci_hi": 27.171059052979594
+    },
+    "semscore": {
+      "point": 0.8085138170342696,
+      "boot_mean": 0.8090170059737406,
+      "boot_std": 0.02620961851776006,
+      "ci_lo": 0.7566946765702022,
+      "ci_hi": 0.8550378204176301
+    },
+    "raw_wer": {
+      "point": 47.5024485798237,
+      "boot_mean": 47.62379526287573,
+      "boot_std": 3.3319630988514626,
+      "ci_lo": 41.380907823279024,
+      "ci_hi": 54.360592021550204
+    },
+    "raw_cer": {
+      "point": 24.79849082490139,
+      "boot_mean": 24.878760090564807,
+      "boot_std": 2.28128731630399,
+      "ci_lo": 20.8044970651196,
+      "ci_hi": 29.6482472117439
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "Direct EN+DE FT",
+    "subset": "DE",
+    "cells": [
+      "direct_largev3_de"
+    ]
+  },
+  "direct_largev3_combined": {
+    "n_utterances": 142,
+    "wer": {
+      "point": 22.441486920605783,
+      "boot_mean": 22.202921806488455,
+      "boot_std": 2.4888163475537493,
+      "ci_lo": 17.23216858632343,
+      "ci_hi": 26.894296572185567
+    },
+    "cer": {
+      "point": 13.725138864002867,
+      "boot_mean": 13.62896367292722,
+      "boot_std": 1.5958950015680538,
+      "ci_lo": 10.439386848031,
+      "ci_hi": 16.71731944264839
+    },
+    "semscore": {
+      "point": 0.9110889860337049,
+      "boot_mean": 0.9107896485952005,
+      "boot_std": 0.013155044148698062,
+      "ci_lo": 0.8832714915616622,
+      "ci_hi": 0.9354929675164462
+    },
+    "raw_wer": {
+      "point": 30.63314711359404,
+      "boot_mean": 30.473142366116292,
+      "boot_std": 2.502943558586769,
+      "ci_lo": 25.512179361873113,
+      "ci_hi": 35.52211667989076
+    },
+    "raw_cer": {
+      "point": 15.833926031294451,
+      "boot_mean": 15.761755698888923,
+      "boot_std": 1.6221594934602404,
+      "ci_lo": 12.664474563021656,
+      "ci_hi": 19.06840057062224
+    },
+    "n_boot": 1000,
+    "seed": 42,
+    "normalization": "Whisper tokenizer.normalize() for English; Whisper tokenizer.basic_normalize(remove_diacritics=False) for German",
+    "normalizer_model": "openai/whisper-small",
+    "model": "Whisper-Large-v3",
+    "stage": "Direct EN+DE FT",
+    "subset": "Combined",
+    "cells": [
+      "direct_largev3_en",
+      "direct_largev3_de"
+    ]
+  }
+}

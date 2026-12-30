@@ -1,0 +1,110 @@
+[
+  {
+    "checkpoint": "pretrained",
+    "task": "domain",
+    "H": 45.477507445075034,
+    "p_value": 8.533605196964286e-06,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": true,
+    "bonferroni_p_adj": 7.680244677267857e-05,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 1.280040779544643e-05
+  },
+  {
+    "checkpoint": "pretrained",
+    "task": "language",
+    "H": 63.86898669396105,
+    "p_value": 4.409027278499999e-09,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": true,
+    "bonferroni_p_adj": 3.968124550649999e-08,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 3.968124550649999e-08
+  },
+  {
+    "checkpoint": "pretrained",
+    "task": "wer",
+    "H": 25.43999999999997,
+    "p_value": 0.012870087856886784,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": false,
+    "bonferroni_p_adj": 0.11583079071198106,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 0.016547255815997294
+  },
+  {
+    "checkpoint": "en_ft",
+    "task": "domain",
+    "H": 45.94278673375094,
+    "p_value": 7.097548981473574e-06,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": true,
+    "bonferroni_p_adj": 6.387794083326217e-05,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 1.2775588166652434e-05
+  },
+  {
+    "checkpoint": "en_ft",
+    "task": "language",
+    "H": 55.90779096975477,
+    "p_value": 1.2435490046292422e-07,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": true,
+    "bonferroni_p_adj": 1.119194104166318e-06,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 3.7306470138877265e-07
+  },
+  {
+    "checkpoint": "en_ft",
+    "task": "wer",
+    "H": 8.145454545454555,
+    "p_value": 0.7736627719080359,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": false,
+    "bonferroni_p_adj": 1.0,
+    "fdr_bh_reject_0.05": false,
+    "fdr_bh_p_adj": 0.7736627719080359
+  },
+  {
+    "checkpoint": "ml_ft",
+    "task": "domain",
+    "H": 51.19283295560589,
+    "p_value": 8.61278131735408e-07,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": true,
+    "bonferroni_p_adj": 7.751503185618671e-06,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 1.937875796404668e-06
+  },
+  {
+    "checkpoint": "ml_ft",
+    "task": "language",
+    "H": 55.90779096975477,
+    "p_value": 1.2435490046292422e-07,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": true,
+    "bonferroni_p_adj": 1.119194104166318e-06,
+    "fdr_bh_reject_0.05": true,
+    "fdr_bh_p_adj": 3.7306470138877265e-07
+  },
+  {
+    "checkpoint": "ml_ft",
+    "task": "wer",
+    "H": 8.173426573426582,
+    "p_value": 0.7714350357168344,
+    "n_layers": 13,
+    "n_seeds": 5,
+    "bonferroni_reject_0.05": false,
+    "bonferroni_p_adj": 1.0,
+    "fdr_bh_reject_0.05": false,
+    "fdr_bh_p_adj": 0.7736627719080359
+  }
+]

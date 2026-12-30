@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-labelledby="t d" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title id="t">Understanding Multilingual Medical ASR Adaptation Through Layer-Wise Analysis</title>
+<desc id="d">Title banner with a chart of representation drift in each Whisper-Small encoder layer after medical and general English fine-tuning. Drift grows towards the last layers.</desc>
+<rect width="1280" height="360" rx="14" fill="#0E1B2C"/>
+<text x="56" y="112" font-size="42" fill="#FFFFFF" font-weight="700" text-anchor="start">Understanding Multilingual</text>
+<text x="56" y="164" font-size="42" fill="#FFFFFF" font-weight="700" text-anchor="start">Medical ASR Adaptation</text>
+<text x="56" y="216" font-size="42" fill="#FFFFFF" font-weight="700" text-anchor="start">Through Layer-Wise Analysis</text>
+<text x="56" y="268" font-size="20" fill="#B9C7D8" font-weight="400" text-anchor="start">Whisper fine-tuning for English and German medical speech:</text>
+<text x="56" y="296" font-size="20" fill="#B9C7D8" font-weight="400" text-anchor="start">what improves, and which encoder layers change</text>
+<text x="760" y="62" font-size="17" fill="#E6EDF5" font-weight="600" text-anchor="start">Representation drift by encoder layer (Whisper-Small)</text>
+<text x="760" y="84" font-size="14" fill="#B9C7D8" font-weight="400" text-anchor="start">1 − cosine similarity to the pretrained model</text>
+<text x="1160" y="128.0" font-size="14" fill="#56B4E9" font-weight="400" text-anchor="end">0.110</text>
+<rect x="760.0" y="266.5" width="11" height="1.5" rx="1.5" fill="#56B4E9"/>
+<rect x="772.0" y="266.5" width="11" height="1.5" rx="1.5" fill="#E3A3C6"/>
+<text x="771.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">0</text>
+<rect x="794.0" y="264.8" width="11" height="3.2" rx="1.5" fill="#56B4E9"/>
+<rect x="806.0" y="263.9" width="11" height="4.1" rx="1.5" fill="#E3A3C6"/>
+<text x="805.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">1</text>
+<rect x="828.0" y="261.4" width="11" height="6.6" rx="1.5" fill="#56B4E9"/>
+<rect x="840.0" y="260.8" width="11" height="7.2" rx="1.5" fill="#E3A3C6"/>
+<text x="839.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">2</text>
+<rect x="862.0" y="256.9" width="11" height="11.1" rx="1.5" fill="#56B4E9"/>
+<rect x="874.0" y="257.3" width="11" height="10.7" rx="1.5" fill="#E3A3C6"/>
+<text x="873.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">3</text>
+<rect x="896.0" y="252.8" width="11" height="15.2" rx="1.5" fill="#56B4E9"/>
+<rect x="908.0" y="250.3" width="11" height="17.7" rx="1.5" fill="#E3A3C6"/>
+<text x="907.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">4</text>
+<rect x="930.0" y="248.7" width="11" height="19.3" rx="1.5" fill="#56B4E9"/>
+<rect x="942.0" y="246.1" width="11" height="21.9" rx="1.5" fill="#E3A3C6"/>
+<text x="941.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">5</text>
+<rect x="964.0" y="236.8" width="11" height="31.2" rx="1.5" fill="#56B4E9"/>
+<rect x="976.0" y="235.4" width="11" height="32.6" rx="1.5" fill="#E3A3C6"/>
+<text x="975.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">6</text>
+<rect x="998.0" y="238.7" width="11" height="29.3" rx="1.5" fill="#56B4E9"/>
+<rect x="1010.0" y="236.3" width="11" height="31.7" rx="1.5" fill="#E3A3C6"/>
+<text x="1009.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">7</text>
+<rect x="1032.0" y="225.3" width="11" height="42.7" rx="1.5" fill="#56B4E9"/>
+<rect x="1044.0" y="226.0" width="11" height="42.0" rx="1.5" fill="#E3A3C6"/>
+<text x="1043.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">8</text>
+<rect x="1066.0" y="232.3" width="11" height="35.7" rx="1.5" fill="#56B4E9"/>
+<rect x="1078.0" y="234.3" width="11" height="33.7" rx="1.5" fill="#E3A3C6"/>
+<text x="1077.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">9</text>
+<rect x="1100.0" y="233.8" width="11" height="34.2" rx="1.5" fill="#56B4E9"/>
+<rect x="1112.0" y="235.4" width="11" height="32.6" rx="1.5" fill="#E3A3C6"/>
+<text x="1111.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">10</text>
+<rect x="1134.0" y="226.8" width="11" height="41.2" rx="1.5" fill="#56B4E9"/>
+<rect x="1146.0" y="239.6" width="11" height="28.4" rx="1.5" fill="#E3A3C6"/>
+<text x="1145.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">11</text>
+<rect x="1168.0" y="116.0" width="11" height="152.0" rx="1.5" fill="#56B4E9"/>
+<rect x="1180.0" y="140.0" width="11" height="128.0" rx="1.5" fill="#E3A3C6"/>
+<text x="1179.5" y="288" font-size="13" fill="#B9C7D8" font-weight="400" text-anchor="middle">12</text>
+<line x1="754" x2="1196" y1="268.5" y2="268.5" stroke="#5B6F87"/>
+<rect x="760" y="308" width="12" height="12" rx="2" fill="#56B4E9"/>
+<text x="779" y="319" font-size="15" fill="#E6EDF5" font-weight="400" text-anchor="start">after medical fine-tuning</text>
+<rect x="975" y="308" width="12" height="12" rx="2" fill="#E3A3C6"/>
+<text x="994" y="319" font-size="15" fill="#E6EDF5" font-weight="400" text-anchor="start">after general fine-tuning</text>
+</svg>

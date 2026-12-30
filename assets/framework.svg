@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-labelledby="t d" font-family="'Helvetica Neue',Helvetica,Arial,sans-serif">
+<title id="t">Study framework</title>
+<desc id="d">Medical English, medical German and general English speech feed four training strategies. The resulting models are evaluated for recognition quality, and Whisper-Small is analysed layer by layer with representation drift and probing.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#5A6675"/></marker></defs>
+<rect width="1200" height="560" rx="12" fill="#FFFFFF" stroke="#D5DBE3"/>
+<text x="32" y="46" font-size="19" fill="#16202C" font-weight="700" text-anchor="start">1  Speech data</text>
+<text x="400" y="46" font-size="19" fill="#16202C" font-weight="700" text-anchor="start">2  Adaptation strategies</text>
+<text x="808" y="46" font-size="19" fill="#16202C" font-weight="700" text-anchor="start">3  Analysis</text>
+<rect x="32" y="72" width="280" height="112" rx="8" fill="#EAF4FA" stroke="#0072B2" stroke-width="1.6"/>
+<text x="48" y="100" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Medical English</text>
+<text x="48" y="123" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Kaggle medical speech, public</text>
+<text x="48" y="143" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">997 / 136 / 104 utterances</text>
+<text x="48" y="163" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">(train / validation / test)</text>
+<rect x="32" y="212" width="280" height="112" rx="8" fill="#FDF5E6" stroke="#E69F00" stroke-width="1.6"/>
+<text x="48" y="240" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Medical German</text>
+<text x="48" y="263" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">PoCaP corpus, not public</text>
+<text x="48" y="283" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">86 / 37 / 38 utterances</text>
+<text x="48" y="303" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">(train / validation / test)</text>
+<rect x="32" y="404" width="280" height="112" rx="8" fill="#F4F6F8" stroke="#7A8796" stroke-width="1.6"/>
+<text x="48" y="432" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">General English</text>
+<text x="48" y="455" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">LibriSpeech, public</text>
+<text x="48" y="475" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">997 training utterances, matched</text>
+<text x="48" y="495" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">to the medical English set</text>
+<rect x="400" y="72" width="320" height="52" rx="8" fill="#F4F6F8" stroke="#7A8796" stroke-width="1.6"/>
+<text x="416" y="100" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Zero-shot baseline</text>
+<rect x="400" y="138" width="320" height="72" rx="8" fill="#EAF4FA" stroke="#0072B2" stroke-width="1.6"/>
+<text x="416" y="166" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Monolingual</text>
+<text x="416" y="189" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">English only, or German only</text>
+<rect x="400" y="224" width="320" height="72" rx="8" fill="#FAF0F5" stroke="#CC79A7" stroke-width="1.6"/>
+<text x="416" y="252" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Two-stage</text>
+<text x="416" y="275" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">English first, then English + German</text>
+<rect x="400" y="310" width="320" height="72" rx="8" fill="#FAF0F5" stroke="#CC79A7" stroke-width="1.6"/>
+<text x="416" y="338" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Direct multilingual</text>
+<text x="416" y="361" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">English + German in one stage</text>
+<rect x="400" y="428" width="320" height="72" rx="8" fill="#F4F6F8" stroke="#7A8796" stroke-width="1.6"/>
+<text x="416" y="456" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">General-domain control</text>
+<text x="416" y="479" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Whisper-Small, same size and 400 steps</text>
+<rect x="808" y="72" width="360" height="132" rx="8" fill="#EAF4FA" stroke="#0072B2" stroke-width="1.6"/>
+<text x="824" y="100" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Recognition quality</text>
+<text x="824" y="123" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Whisper Base, Small, Medium, Large-v3</text>
+<text x="824" y="143" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Normalized WER, bootstrap 95% intervals</text>
+<text x="824" y="163" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Recall of corpus-salient medical terms</text>
+<text x="824" y="183" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Wav2Vec2 zero-shot reference</text>
+<rect x="808" y="384" width="360" height="132" rx="8" fill="#FDF5E6" stroke="#E69F00" stroke-width="1.6"/>
+<text x="824" y="412" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Representation drift</text>
+<text x="824" y="435" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Whisper-Small, encoder layers 0 to 12</text>
+<text x="824" y="455" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Cosine similarity and linear CKA</text>
+<text x="824" y="475" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Medical vs. general fine-tuning</text>
+<text x="824" y="495" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Five seeded subsamples</text>
+<rect x="808" y="228" width="360" height="132" rx="8" fill="#FAF0F5" stroke="#CC79A7" stroke-width="1.6"/>
+<text x="824" y="256" font-size="17" fill="#16202C" font-weight="700" text-anchor="start">Layer-wise probes</text>
+<text x="824" y="279" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Whisper-Small, encoder layers 0 to 12</text>
+<text x="824" y="299" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Domain, language, error level</text>
+<text x="824" y="319" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Logistic regression, linear SVC, MLP</text>
+<text x="824" y="339" font-size="14.5" fill="#3C4858" font-weight="400" text-anchor="start">Stratified 5-fold cross-validation</text>
+<path d="M312 128H352V227H392" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M312 268H352V227H392" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M312 460H392" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M728 72H738V382H728" fill="none" stroke="#5A6675" stroke-width="1.8"/>
+<path d="M738 138H800" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M738 294H800" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M738 360H770V424H800" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M720 464H800" fill="none" stroke="#5A6675" stroke-width="1.8" marker-end="url(#a)"/>
+</svg>

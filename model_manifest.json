@@ -1,0 +1,381 @@
+{
+  "description": "The 17 fine-tuned checkpoints behind the paper. Weights are not included in this repository; the checksums identify them.",
+  "availability": "On reasonable request, subject to authorization. Models marked trained_on_restricted_german_data derive from a corpus that is not public.",
+  "loading": "The paper's evaluation used each pretrained model's own processor, not one saved with a checkpoint.",
+  "zero_shot_models": [
+    {
+      "model_id": "openai/whisper-base",
+      "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb"
+    },
+    {
+      "model_id": "openai/whisper-small",
+      "revision": "973afd24965f72e36ca33b3055d56a652f456b4d"
+    },
+    {
+      "model_id": "openai/whisper-medium",
+      "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e"
+    },
+    {
+      "model_id": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1"
+    },
+    {
+      "model_id": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156"
+    },
+    {
+      "model_id": "facebook/wav2vec2-large-960h-lv60-self",
+      "revision": "54074b1c16f4de6a5ad59affb4caa8f2ea03a119"
+    },
+    {
+      "model_id": "jonatasgrosman/wav2vec2-large-xlsr-53-german",
+      "revision": "4b8a02957378d0f2da2ef74091156b032c485a89"
+    }
+  ],
+  "checkpoints": [
+    {
+      "adaptation": "English-only",
+      "architecture": "whisper-base",
+      "selected_step": 400,
+      "evaluation_variable": "EN_ONLY_BASE_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-base",
+        "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 10.97,
+      "trained_on_restricted_german_data": false,
+      "weights": {
+        "size_bytes": 290403936,
+        "sha256": "f0b9ab55b4b835f14eab333ced162ec2074d87fca0a6d90098bd146822768bf3"
+      }
+    },
+    {
+      "adaptation": "English-only",
+      "architecture": "whisper-small",
+      "selected_step": 400,
+      "evaluation_variable": "EN_ONLY_SMALL_CKPT",
+      "paper_experiments": [
+        "Table 1",
+        "Fig. 1 and Table 3 probes",
+        "Fig. 2 drift"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-small",
+        "revision": "973afd24965f72e36ca33b3055d56a652f456b4d"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 10.25,
+      "trained_on_restricted_german_data": false,
+      "weights": {
+        "size_bytes": 966995080,
+        "sha256": "d0a91aa52401f69447613299c1d193c5aa35e6283e75fc72f4f19ecf5708b614"
+      }
+    },
+    {
+      "adaptation": "English-only",
+      "architecture": "whisper-medium",
+      "selected_step": 800,
+      "evaluation_variable": "EN_ONLY_MEDIUM_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-medium",
+        "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 6.18,
+      "trained_on_restricted_german_data": false,
+      "weights": {
+        "size_bytes": 3055544304,
+        "sha256": "56e413b1a19b7cb7587de687434ec60fe1c579c6718809168b8cdec0d0130f55"
+      }
+    },
+    {
+      "adaptation": "English-only",
+      "architecture": "whisper-large-v3",
+      "selected_step": 400,
+      "evaluation_variable": "EN_ONLY_LARGE_V3_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-large-v3",
+        "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1"
+      },
+      "weights_dtype": "BF16",
+      "validation_wer_unnormalized": 11.89,
+      "trained_on_restricted_german_data": false,
+      "weights": {
+        "size_bytes": 3087132232,
+        "sha256": "9d8c646fa4e1b84a1014dd3261299f3a21dc982313e50d5c59e3676f56289497"
+      }
+    },
+    {
+      "adaptation": "German-only",
+      "architecture": "whisper-base",
+      "selected_step": 400,
+      "evaluation_variable": "DE_ONLY_BASE_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-base",
+        "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 59.87,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 290403936,
+        "sha256": "2a324c66c63cb340e9ee27d0f561bd854cefc2d6bdd4cb52c22c01e389993b9e"
+      }
+    },
+    {
+      "adaptation": "German-only",
+      "architecture": "whisper-small",
+      "selected_step": 200,
+      "evaluation_variable": "DE_ONLY_SMALL_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-small",
+        "revision": "973afd24965f72e36ca33b3055d56a652f456b4d"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 53.16,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 966995080,
+        "sha256": "e0bd2fb6b96ce975376633a23adf0425d2bcc6572ac57869f25ad529eb59a589"
+      }
+    },
+    {
+      "adaptation": "German-only",
+      "architecture": "whisper-medium",
+      "selected_step": 800,
+      "evaluation_variable": "DE_ONLY_MEDIUM_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-medium",
+        "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 102.32,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 3055544304,
+        "sha256": "c76ae44e325849f05a24b2088ad3e433fbd928b32f36ba4cc329f686fede45c8"
+      }
+    },
+    {
+      "adaptation": "German-only",
+      "architecture": "whisper-large-v3",
+      "selected_step": 200,
+      "evaluation_variable": "DE_ONLY_LARGE_V3_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-large-v3",
+        "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1"
+      },
+      "weights_dtype": "BF16",
+      "validation_wer_unnormalized": 44.26,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 3087132232,
+        "sha256": "d3ac798bab6ae1bf392a09784a7d19f8df79fa2a15df0f0848c15d697430a2ab"
+      }
+    },
+    {
+      "adaptation": "two-stage EN->EN+DE",
+      "architecture": "whisper-base",
+      "selected_step": 1400,
+      "evaluation_variable": "EN_TO_ENDE_BASE_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-base",
+        "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 29.17,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 290403936,
+        "sha256": "fd87fe22cd7d5bd05f2b181933e1ab8d7af9faa797b6966ce10e5c9b2dcd2f8b"
+      }
+    },
+    {
+      "adaptation": "two-stage EN->EN+DE",
+      "architecture": "whisper-small",
+      "selected_step": 1400,
+      "evaluation_variable": "EN_TO_ENDE_SMALL_CKPT",
+      "paper_experiments": [
+        "Table 1",
+        "Fig. 1 and Table 3 probes",
+        "Fig. 2 drift"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-small",
+        "revision": "973afd24965f72e36ca33b3055d56a652f456b4d"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 26.73,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 966995080,
+        "sha256": "bfaeec9cc639481a7e8702e4cf954aa2e94565cfccbc2da1a301d1f9dbd8062d"
+      }
+    },
+    {
+      "adaptation": "two-stage EN->EN+DE",
+      "architecture": "whisper-medium",
+      "selected_step": 1800,
+      "evaluation_variable": "EN_TO_ENDE_MEDIUM_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-medium",
+        "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 26.82,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 3055544304,
+        "sha256": "55b79ebf4e63fa4baf657e040806886da1e5902ce0aa69df4ea7f83109a67b1e"
+      }
+    },
+    {
+      "adaptation": "two-stage EN->EN+DE",
+      "architecture": "whisper-large-v3",
+      "selected_step": 1400,
+      "evaluation_variable": "EN_TO_ENDE_LARGE_V3_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-large-v3",
+        "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1"
+      },
+      "weights_dtype": "BF16",
+      "validation_wer_unnormalized": 27.47,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 3087132232,
+        "sha256": "a7782ac19aa440ee16b2d818cc98d4eec12f264243060657df4a9e1415ecd7c8"
+      }
+    },
+    {
+      "adaptation": "direct EN+DE",
+      "architecture": "whisper-base",
+      "selected_step": 800,
+      "evaluation_variable": "DIRECT_ENDE_BASE_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-base",
+        "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 28.38,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 290403936,
+        "sha256": "570bc30bef3ae76ad3d9cfc30685875ec89b059e9aa938d78b46f8894580fcc5"
+      }
+    },
+    {
+      "adaptation": "direct EN+DE",
+      "architecture": "whisper-small",
+      "selected_step": 800,
+      "evaluation_variable": "DIRECT_ENDE_SMALL_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-small",
+        "revision": "973afd24965f72e36ca33b3055d56a652f456b4d"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 27.08,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 966995080,
+        "sha256": "ae437a845e77861acef741f0911c1b770e36dd522346c07cbc169803f02b621e"
+      }
+    },
+    {
+      "adaptation": "direct EN+DE",
+      "architecture": "whisper-medium",
+      "selected_step": 600,
+      "evaluation_variable": "DIRECT_ENDE_MEDIUM_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-medium",
+        "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 19.85,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 3055544304,
+        "sha256": "b2b4b25fd23df07d37203fdc49280a196a4e65c1b3f9681ee339e3e52140dc78"
+      }
+    },
+    {
+      "adaptation": "direct EN+DE",
+      "architecture": "whisper-large-v3",
+      "selected_step": 400,
+      "evaluation_variable": "DIRECT_ENDE_LARGE_V3_CKPT",
+      "paper_experiments": [
+        "Table 1"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-large-v3",
+        "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1"
+      },
+      "weights_dtype": "BF16",
+      "validation_wer_unnormalized": 26.34,
+      "trained_on_restricted_german_data": true,
+      "weights": {
+        "size_bytes": 3087132232,
+        "sha256": "1ac39bf703e82795a90315a03d2a79ca5df3c8304361535ceea8a9b79bc1107c"
+      }
+    },
+    {
+      "adaptation": "general-domain control (LibriSpeech)",
+      "architecture": "whisper-small",
+      "selected_step": 400,
+      "evaluation_variable": "WHISPER_GENERAL_FT_CKPT",
+      "paper_experiments": [
+        "representation drift control"
+      ],
+      "pretrained_base": {
+        "model_id": "openai/whisper-small",
+        "revision": "973afd24965f72e36ca33b3055d56a652f456b4d"
+      },
+      "weights_dtype": "F32",
+      "validation_wer_unnormalized": 12.21,
+      "trained_on_restricted_german_data": false,
+      "weights": {
+        "size_bytes": 966995080,
+        "sha256": "3e2780ec35ba8d9d96af1e7b5d09d23f21385120ac88337520b0e1b63d1b2485"
+      }
+    }
+  ]
+}

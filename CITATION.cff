@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper."
+title: "Understanding Multilingual Medical ASR Adaptation Through Layer-Wise Analysis: code and results"
+type: software
+version: 0.1.0
+authors: &authors
+  - {family-names: Kahali, given-names: Souranil, affiliation: "Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg"}
+  - {family-names: Bose, given-names: Rituparna, affiliation: "Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg"}
+  - {family-names: Hernandez, given-names: Abner, affiliation: "Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg"}
+  - {family-names: Arias-Vergara, given-names: Tomas, affiliation: "Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg"}
+  - {family-names: Maier, given-names: Andreas, affiliation: "Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg"}
+  - {family-names: Ma, given-names: Ning, affiliation: "School of Computer Science, University of Sheffield"}
+  - {family-names: Perez-Toro, given-names: Paula Andrea, affiliation: "Pattern Recognition Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg; Chair for AI in Healthcare and Medicine, Technical University of Munich"}
+repository-code: "https://github.com/souranilkahali/multilingual-medical-asr"
+preferred-citation:
+  type: article
+  title: "Understanding Multilingual Medical ASR Adaptation Through Layer-Wise Analysis"
+  authors: *authors
+  year: 2026
+  journal: "arXiv preprint arXiv:2608.18825"
+  url: "https://arxiv.org/abs/2608.18825"

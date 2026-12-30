@@ -1,0 +1,28 @@
+# Data, caches, checkpoints and outputs stay local
+workspace/
+logs/
+*.wav
+*.flac
+*.mp3
+*.npz
+*.jsonl
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.arrow
+*.zip
+
+# Credentials and local settings
+.env*
+env_*.sh
+*.pem
+*.key
+
+# Python and system files
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
